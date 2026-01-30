@@ -794,11 +794,11 @@ public class SoapDialog extends javax.swing.JDialog {
         ks.load(in, "programpix".toCharArray());
 
         Key key = null;
-        if (teste) {
-            key = ks.getCertificate("teste sa acesso (dgita issuing ca1)").getPublicKey();
-        } else {
+        //if (teste) {
+         //   key = ks.getCertificate("teste sa acesso (dgita issuing ca1)").getPublicKey();
+       // } else {
             key = ks.getCertificate("chave cifra publica at (dgita issuing ca2)").getPublicKey();
-        }
+        //}
 
         in.close();
 
